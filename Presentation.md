@@ -2,7 +2,7 @@
 * Login als Administrator
 * Zeigen wo man das Semester anlegen könnte
 * Zeigen der User Administration?
-* Zeigen der Lab-Administration
+* Zeigen der Praktika-Verwaltung
 * Eine Beschreibung für ein Lab verfassen
 * Whitelists zeigen
 * CSV Upload von Whitelist zeigen
