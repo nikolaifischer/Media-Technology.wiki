@@ -16,6 +16,8 @@
 * Erstellen von News
 * Erstellen von 3 Labs für einen Labtype
 * Zeigen, dass die Labbeschreibung für Tutoren jetzt da angezeigt wird
+* Labs können bearbeitet werden
+* Labs können gelöscht werden
 * Erstellen von Übungsterminen
 * Ausloggen des Tutors
 
