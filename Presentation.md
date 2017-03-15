@@ -4,6 +4,8 @@
 * Zeigen der User Administration?
 * Zeigen der Praktika-Verwaltung
 * Eine Beschreibung für ein Lab verfassen
+* Erstellen von Übungsterminen
+* Unique Date "Klausur" erstellen
 * Whitelists zeigen
 * CSV Upload von Whitelist zeigen
 * Ergänzen der Whitelist um eine echte E-mail, der Tutor wird
@@ -15,10 +17,10 @@
 * Anmelden mit dem neuen Account
 * Erstellen von News
 * Erstellen von 3 Labs für einen Labtype
-* Zeigen, dass die Labbeschreibung für Tutoren jetzt da angezeigt wird
+* Zeigen, dass die Lab-beschreibung für Tutoren jetzt da angezeigt wird
 * Labs können bearbeitet werden
 * Labs können gelöscht werden
-* Erstellen von Übungsterminen
+* Zeigen, dass Labs & Übungen im Calendar stehen
 * Ausloggen des Tutors
 
 ----------------
@@ -31,7 +33,7 @@
 * Eintreten in eine Neue Gruppe (hier auf "Join Random Group" hinweisen)
 * Eintreten in eine Übung
 * Setzen von Prios für die 3 vorhin erstellen Labs
-* Hinweisen, dass der ganze shit jetzt im Kalendar steht
+* Darauf hinweisen, dass der ganze shit jetzt im Kalendar steht
 
 --------------------
 
@@ -48,7 +50,4 @@
 
 * Als Dakota einloggen
 * Zeigen dass im Kalendar jetzt ein Labtermin auftaucht (irgendwo im Mai/Juni/Juli).
-
-
-
 
