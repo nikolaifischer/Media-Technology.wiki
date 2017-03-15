@@ -15,6 +15,7 @@
 * Anmelden mit dem neuen Account
 * Erstellen von News
 * Erstellen von 3 Labs für einen Labtype
+* Zeigen, dass die Labbeschreibung für Tutoren jetzt da angezeigt wird
 * Erstellen von Übungsterminen
 * Ausloggen des Tutors
 
