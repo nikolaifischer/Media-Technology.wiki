@@ -30,7 +30,8 @@
 * Login als z.B. Dakota
 * Homescreen zeigen: News werden jetzt angezeigt, links die Gruppe von Dakota
 * Erst Austreten aus der Gruppe (ist jetzt zu doof das in der seed noch mal zu ändern) => Komplette Gruppe wird gelöscht
-* Eintreten in eine Neue Gruppe (hier auf "Join Random Group" hinweisen)
+* Eintreten in eine Neue Gruppe (hier auf "Join Random Group" hinweisen):
+     * gianna@campus.lmu.de, orlando@campus.lmu.de, jacky@campus.lmu.de
 * Eintreten in eine Übung
 * Setzen von Prios für die 3 vorhin erstellen Labs
 * Darauf hinweisen, dass der ganze shit jetzt im Kalendar steht
