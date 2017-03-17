@@ -27,14 +27,13 @@
 
 ## Student
 
-* Login als z.B. Dakota
-* Homescreen zeigen: News werden jetzt angezeigt, links die Gruppe von Dakota
-* Erst Austreten aus der Gruppe (ist jetzt zu doof das in der seed noch mal zu ändern) => Komplette Gruppe wird gelöscht
-* Eintreten in eine Neue Gruppe (hier auf "Join Random Group" hinweisen):
+* Login als mareike@campus.lmu.de PW: test
+* Homescreen zeigen: News werden jetzt angezeigt, links kann man Gruppe beitreten
+* Eintreten in eine neue Gruppe (hier auf "Join Random Group" hinweisen):
      * gianna@campus.lmu.de, orlando@campus.lmu.de, jacky@campus.lmu.de
-* Eintreten in eine Übung
+* Eintreten in eine Übung (NICHT AUS DER BISHERIGEN AUSTRETEN)
 * Setzen von Prios für die 3 vorhin erstellen Labs
-* Darauf hinweisen, dass der ganze shit jetzt im Kalendar steht
+* Darauf hinweisen, dass der ganze shit (Übungen) jetzt im Kalendar steht
 
 --------------------
 
@@ -49,6 +48,8 @@
 
 ## Student
 
-* Als Dakota einloggen
-* Zeigen dass im Kalendar jetzt ein Labtermin auftaucht (irgendwo im Mai/Juni/Juli).
+* Als Mareike einloggen
+* Zeigen dass im Kalender jetzt ein Labtermin auftaucht (irgendwo im Mai/Juni/Juli).
+
+(_beim Tutor steht im jeweiligen Lab jetzt der Name der Gruppe_)
 
