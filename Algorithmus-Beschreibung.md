@@ -1,23 +1,23 @@
 **Input:**
 
-Gruppen: /n
-[ 
- {
-    "groupName": "Gruppe1",
-    "choosenDate": [
-			{
-				"dateTime": "01/02/2017 14:30",
-				"priority": "1"
-			},{
-				"dateTime": "01/02/2017 14:15",
-				"priority": "2"
-			},{
-				"dateTime": "01/02/2017 14:00",
-				"priority": "3"
-			}
-		]
-  }
-]
+Gruppen:
+`[ `
+ `{`
+    `"groupName": "Gruppe1",`
+    `"choosenDate": [`
+			`{`
+				`"dateTime": "01/02/2017 14:30",`
+				`"priority": "1"`
+			`},{`
+				`"dateTime": "01/02/2017 14:15",`
+				`"priority": "2"`
+			`},{`
+				`"dateTime": "01/02/2017 14:00",`
+				`"priority": "3"`
+			`}`
+		`]`
+  `}`
+`]`
 
 Daten: 
 [
