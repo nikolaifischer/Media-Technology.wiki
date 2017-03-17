@@ -69,6 +69,7 @@ Durchlauf: (Der Durchlauf geschieht so lange bis jeder Termin einmal „Start Te
 
 Alle Termine durchlaufen und an jedem Termin auf dem nur eine Gruppe sitzt einen saveFlag mit 1 setzten.
 Alle mit Prio 1 und 2, die alleine auf einem Termin sitzen bekommen sofort den Termin und die assignedFlag wird auf 1 gesetzt.
+
 Begin bei erstem Termin (oder Termine auf denen noch nicht gesucht wurde). Wenn mehrere Einser zur verfügbar sind, Verlosung unter diesen. Gewinner wird auf vergebenFlag:1 gesetzt. Alle anderen activeFlagPrio von den anderen Gruppen, zu diesem Termin, die verloren haben werden auf 0 gesetzt. 
 
 Dann nächster Termin: Gruppen mit, nur noch einem aktiven Termin, haben höchste Priorität. Aus diesen Gruppen wird nach der höchsten Priorität gesucht und diese gewinnt (Die anderen bekommen eine Email um sich einen neuen Termin zu suchen). Gibt es keine, nur mit einem Termin, dann wird nach Gruppen mit nur noch zwei Terminen gesucht. Sollte es welche geben konkurrieren diese mit den Prio 1 Gruppen, auf diesem Termin, die noch drei Termine haben. Sollte es unter den Gruppen mit nur zwei Terminen einen mit Prio 1, auf diesem Termin, geben bekommt diese den Termin. Bei zwei Gruppen mit jeweils noch zwei offenen Terminen wird der Gewinner nach der höheren Priorität vergeben, sonst Verlosung. Gewinner wird auf vergebenFlag:1 gesetzt. Alle anderen Prio‘s von den anderen Gruppen, zu diesem Termin, die verloren haben werden auf inaktiv gesetzt.
