@@ -1,6 +1,6 @@
 **Input:**
 
-Gruppen:
+Gruppen: /n
 [ 
  {
     "groupName": "Gruppe1",
