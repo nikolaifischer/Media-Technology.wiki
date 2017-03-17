@@ -1,34 +1,37 @@
 **Input:**
 
 Gruppen:
-`[ `
- `{`
-    `"groupName": "Gruppe1",`
-    `"choosenDate": [`
-			`{`
-				`"dateTime": "01/02/2017 14:30",`
-				`"priority": "1"`
-			`},{`
-				`"dateTime": "01/02/2017 14:15",`
-				`"priority": "2"`
-			`},{`
-				`"dateTime": "01/02/2017 14:00",`
-				`"priority": "3"`
-			`}`
-		`]`
-  `}`
-`]`
-
+``` 
+[ 
+ {
+    "groupName": "Gruppe1",
+    "choosenDate": [
+			{
+				"dateTime": "01/02/2017 14:30",
+				"priority": "1"
+			},{
+				"dateTime": "01/02/2017 14:15",
+				"priority": "2"
+			},{
+				"dateTime": "01/02/2017 14:00",
+				"priority": "3"
+			}
+		]
+  }
+]
+```
 Daten: 
+``` 
 [
        {
 		"dateToCheck":"01/02/2017 14:00"
        }
 ]
-
+``` 
 **Aufbau:**
 
 Gruppen:
+``` 
     "groupName" : itemOfGroup.groupName,
     "choosenDate" : itemOfGroup.choosenDate,
     "assignedFlag" : 0,
@@ -38,27 +41,32 @@ Gruppen:
     "activeFlagPrioOne" : 1,
     "activeFlagPrioTwo" : 1,
     "activeFlagPrioThree" : 1
-
+``` 
 Daten: 
-
+``` 
     "dateAvail" : dateAvailable.dateToCheck,
     "dateAlreadyAssigned" : 0
-
+``` 
 
 **Output:**
 
 Gruppen:
+``` 
     "groupName" : itemOfGroup.groupName,
     "givenDate" : itemOfGroup.choosenDate
-
+``` 
 
 **Bedeutungen:**
 
-saveFlag: 1 -> Gruppe hat eine Prio auf einem Termin alleine ( nur prio 3 )
-saveDate -> Das Datum auf welchem die Gruppe mit Prio 3 alleine ist
-assignedFlag: 1 -> Gruppe hat schon einen Termin bekommen 
-assignedDate -> Das Datum welches die Gruppe bekommen hat.
-activeFlagPrio 1/2/3 : Sollte eine prio(Datum) vergeben sein wird der aktivFlag auf 0 gesetzt
+_saveFlag_: 1 -> Gruppe hat eine Prio auf einem Termin alleine ( nur prio 3 )
+
+_saveDate_-> Das Datum auf welchem die Gruppe mit Prio 3 alleine ist
+
+_assignedFlag_: 1 -> Gruppe hat schon einen Termin bekommen 
+
+_assignedDate_-> Das Datum welches die Gruppe bekommen hat.
+
+_activeFlagPrio_ 1/2/3 : Sollte eine prio(Datum) vergeben sein wird der aktivFlag auf 0 gesetzt
 
 **Auswahl:**
 
